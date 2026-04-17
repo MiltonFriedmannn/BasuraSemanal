@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Instrument Serif", serif;
+
+  --color-background: #fff8f4;
+  --color-on-surface: #1e1b18;
+  --color-on-surface-variant: #574144;
+  --color-primary: #52001e;
+  --color-primary-container: #7a0030;
+  --color-on-primary: #ffffff;
+  --color-secondary-container: #eedae6;
+  --color-on-secondary-container: #6d5e68;
+  --color-surface-container-low: #faf2ec;
+  --color-surface-container: #f5ece6;
+  --color-surface-container-high: #efe7e1;
+  --color-surface-container-highest: #e9e1db;
+  --color-outline-variant: #debfc3;
+  --color-primary-fixed-dim: #ffb2bf;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-on-surface font-sans antialiased;
+  }
+}
+
+.serif-italic {
+  font-family: "Instrument Serif", serif;
+  font-style: italic;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marquee 40s linear infinite;
+}
+
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
